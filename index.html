@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Katalog Enësh Kuzhine</title>
+  <meta name="description" content="Katalog enësh kuzhine me porositje në WhatsApp" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 6h18v2H3V6zm2 4h14l-1.5 8.5a2 2 0 0 1-2 1.5H8.5a2 2 0 0 1-2-1.5L5 10zm3.5 2v6h2v-6h-2zm5 0v6h2v-6h-2z" />
+      </svg>
+      <span>Kitchenware</span>
+    </div>
+    <div class="actions">
+      <button id="toggleCart" class="btn outline">Porosia ime</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls card">
+      <div class="row">
+        <input id="searchInput" type="search" placeholder="Kërko produkte..." />
+        <select id="categorySelect">
+          <option value="">Të gjitha kategoritë</option>
+        </select>
+        <select id="brandSelect">
+          <option value="">Të gjitha brandet</option>
+        </select>
+        <select id="sortSelect" title="Rendit">
+          <option value="relevance">Renditje</option>
+          <option value="priceAsc">Çmimi: nga i ulti</option>
+          <option value="priceDesc">Çmimi: nga i larti</option>
+          <option value="titleAsc">A-Z</option>
+          <option value="titleDesc">Z-A</option>
+        </select>
+      </div>
+      <div class="row">
+        <label>Min ALL <input id="minPrice" type="number" min="0" placeholder="0" /></label>
+        <label>Max ALL <input id="maxPrice" type="number" min="0" placeholder="∞" /></label>
+        <label class="checkbox">
+          <input id="inStockOnly" type="checkbox" />
+          <span>Vetëm në stok</span>
+        </label>
+        <button id="clearFilters" class="btn ghost">Pastro filtrat</button>
+      </div>
+    </section>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Porosia ime</h2>
+      <button id="closeCart" class="icon-btn" aria-label="Mbyll">
+        <span>&times;</span>
+      </button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <div>Artikuj: <strong id="cartCount">0</strong></div>
+        <div>Total: <strong id="cartTotal">0</strong></div>
+      </div>
+      <button id="sendWhatsApp" class="btn primary">Dërgo në WhatsApp</button>
+      <button id="clearCart" class="btn ghost">Pastro listën</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
