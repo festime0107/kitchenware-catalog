@@ -1,6 +1,6 @@
 // --- KONFIGURIMI ---
 const CONFIG = {
-  whatsappNumber: '+355670000000', // NDRYSHOJE ME NUMRIN TËND
+  whatsappNumber: '+355692240590', // NDRYSHOJE ME NUMRIN TËND
   currency: 'ALL',
   locale: 'sq-AL'
 };
